@@ -1,8 +1,15 @@
 # Trust-Region Constrained Self-Distillation (TRSD)
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.08430-b31b1b.svg)](https://arxiv.org/abs/2612.08430)
+
 Code for
 
-> **Trust-region Constraints Improves Continual Learning of Self-distillation Fine-tuning**
+> **Trust-region Constraints Improves Continual Learning of Self-distillation Fine-tuning**  
+> [arXiv:2612.08430](https://arxiv.org/abs/2612.08430)
+
+## Overview
+
+![TRSD overview](figs/Frame%201.png)
 
 ## Introduction
 
@@ -114,11 +121,14 @@ Files are `scripts/single/{qwen,internlm}_{tooluse,science,medical}_{sft,dft}.sh
 ## Citation
 
 ```bibtex
-@misc{trsd,
-  title  = {Trust-region Constraints Improves Continual Learning of Self-distillation Fine-tuning},
-  author = {Anonymous},
-  year   = {2026},
-  note   = {Preprint}
+@misc{mao2026trsd,
+  title         = {Trust-region Constraint Improves Continual Learning of Self-distillation Fine-tuning},
+  author        = {Mao, Yiteng and Li, Wendi and Li, Sharon},
+  year          = {2026},
+  eprint        = {2612.08430},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2612.08430}
 }
 
 @article{sdft,
