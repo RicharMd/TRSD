@@ -1,13 +1,7 @@
 # Trust-Region Constrained Self-Distillation (TRSD)
 
+**Trust-region Constraint Improves Continual Learning of Self-distillation Fine-tuning**  
 [![arXiv](https://img.shields.io/badge/arXiv-2612.08430-b31b1b.svg)](https://arxiv.org/abs/2612.08430)
-
-Code for
-
-> **Trust-region Constraints Improves Continual Learning of Self-distillation Fine-tuning**  
-> [arXiv:2612.08430](https://arxiv.org/abs/2612.08430)
-
-## Overview
 
 ![TRSD overview](figs/Frame%201.png)
 
